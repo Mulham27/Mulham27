@@ -22,7 +22,7 @@ Computer Engineer (B.Sc., Mersin University, 2026) and Full Stack Developer with
  
 ```ts
 const mulham = {
-  location: "Mersin, Turkey 🇹🇷",
+  location: "Turkey 🇹🇷",
   education: "B.Sc. Computer Engineering @ Mersin University (2026), GPA 3.35 / 4.00",
   experience: "Full Stack Developer @ Toros Yazılım (Jul 2024 – Jun 2026)",
   focus: ["React", "TypeScript", "Angular", "Laravel", "Python", "PostgreSQL", "MongoDB"],
