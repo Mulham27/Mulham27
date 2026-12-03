@@ -6,7 +6,7 @@
  
 React · TypeScript · Angular · Laravel · Python
  
-📍 Mersin, Turkey 🇹🇷
+📍 Turkey 🇹🇷
  
 [![Portfolio](https://img.shields.io/badge/Portfolio-mulham.website-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white)](https://mulham.website/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/molham-kallab)
